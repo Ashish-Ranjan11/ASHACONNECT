@@ -14,8 +14,6 @@
 
 [Explore ASHA AI](#asha-ai--the-live-voice-agent) · [Core modules](#one-platform-connected-care) · [Architecture](#system-architecture) · [Run locally](#run-locally)
 
-<img src="frontend-redesigned/public/images/asha-community-voice.jpg" alt="Community health worker outreach — platform design imagery" width="680"/>
-
 *Less time on registers. More time for people.*
 
 </div>
